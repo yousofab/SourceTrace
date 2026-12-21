@@ -1,4 +1,8 @@
-# SourceTrace • Phase 1
+# SourceTrace • Phase 2
+
+[Phase 2 findings](PHASE2.md) · [گزارش فارسی](PHASE2.fa.md) · [Reproduce](REPRODUCE.md)
+
+Aggregate checks and an independent two-attribute memory benchmark completed. CHI participant data unavailable. The original Phase 1 record follows.
 
 **When does the final draft change what writers remember about AI help?**
 
@@ -18,4 +22,4 @@ python -m unittest -v
 git diff --exit-code -- bounds.csv planning.csv
 ```
 
-All calculations use published predicted percentages or hypothetical planning values. No individual data, model training, causal effect estimates, ethics approval or preregistration. The next decision depends on paired data access. Keep participant material outside Git.
+Phase 1 calculations use published predicted percentages or hypothetical planning values. In Phase 1 there were no individual data, model training, causal effect estimates, ethics approval or preregistration. The next decision depends on paired data access. Keep participant material outside Git.

@@ -1,0 +1,5 @@
+judgment,other_stage,hit,false_positive,balanced_accuracy,d_prime,criterion,threshold_s,threshold_guess_A
+idea,H,0.377,0.076,0.6505,1.1191333,0.8729361,0.301,0.1087268
+idea,A,0.793,0.36,0.7165,1.1753336,-0.229208,0.433,0.6349206
+elaboration,H,0.8,0.085,0.8575,2.213825,0.2652913,0.715,0.2982456
+elaboration,A,0.892,0.21,0.841,2.0436558,-0.2154067,0.682,0.6603774

@@ -1,0 +1,10 @@
+table,term,reported,table_implied,round_min,round_max,overlaps
+2,idea,-0.5,-0.1208615,-0.1612903,-0.080524,False
+2,elaboration,-1.19,-0.8224016,-0.853885,-0.7912633,False
+2,interaction,-0.41,-0.7791513,-0.8341882,-0.7240952,False
+3,idea,-3.05,-3.0002801,-3.0095511,-2.9910531,False
+3,elaboration,-1.97,-1.9226146,-1.9319257,-1.9133451,False
+3,interaction,3.81,3.7680203,3.7535793,3.7825096,False
+4,idea,-1.05,-1.0513474,-1.0608046,-1.0419192,True
+4,elaboration,-0.99,-0.9899784,-0.9995465,-0.9804388,True
+4,interaction,1.77,1.7763879,1.7586521,1.794168,True

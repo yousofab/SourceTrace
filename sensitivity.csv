@@ -1,0 +1,15 @@
+judgment,A_minus_H_context,central,endpoint_min,endpoint_max
+idea,hit,0.416,0.34,0.488
+idea,false_positive,0.284,0.239,0.33
+idea,balanced_accuracy,0.066,0.005,0.1245
+idea,d_prime,0.0562003,-0.3247842,0.4384602
+idea,criterion,-1.1021441,-1.2932239,-0.9116016
+idea,threshold_s,0.132,0.01,0.249
+idea,threshold_guess_A,0.5261939,0.4458237,0.6004836
+elaboration,hit,0.092,0.047,0.137
+elaboration,false_positive,0.125,0.086,0.164
+elaboration,balanced_accuracy,-0.0165,-0.0585,0.0255
+elaboration,d_prime,-0.1701692,-0.5365134,0.2011947
+elaboration,criterion,-0.480698,-0.6649061,-0.2960521
+elaboration,threshold_s,-0.033,-0.117,0.051
+elaboration,threshold_guess_A,0.3621317,0.2297404,0.4814373

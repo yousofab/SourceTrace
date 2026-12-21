@@ -1,0 +1,13 @@
+judgment,model,context,hit,fp,reconstructed_hit,reconstructed_fp,max_gap_pp
+idea,equal_variance_shared_d,H,0.377,0.076,0.3823482,0.0740111,0.5348188
+idea,unequal_variance_shared_distributions,H,0.377,0.076,0.377,0.076,0.0
+idea,threshold_shared_s,H,0.377,0.076,0.41,0.043,3.3
+idea,equal_variance_shared_d,A,0.793,0.36,0.788962,0.3652695,0.5269464
+idea,unequal_variance_shared_distributions,A,0.793,0.36,0.793,0.36,0.0
+idea,threshold_shared_s,A,0.793,0.36,0.76,0.393,3.3
+elaboration,equal_variance_shared_d,H,0.8,0.085,0.7878777,0.0918149,1.2122322
+elaboration,unequal_variance_shared_distributions,H,0.8,0.085,0.8,0.085,0.0
+elaboration,threshold_shared_s,H,0.8,0.085,0.79175,0.09325,0.825
+elaboration,equal_variance_shared_d,A,0.892,0.21,0.8996882,0.1979508,1.2049211
+elaboration,unequal_variance_shared_distributions,A,0.892,0.21,0.892,0.21,0.0
+elaboration,threshold_shared_s,A,0.892,0.21,0.90025,0.20175,0.825
