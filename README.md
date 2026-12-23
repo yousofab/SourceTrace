@@ -1,4 +1,10 @@
-# SourceTrace • Phase 3
+# SourceTrace • Phase 4
+
+[Joint models and sampling](p4/README.md) · [گزارش فارسی](p4/REPORT.fa.md) · [Draft protocol](p4/protocol.md) · [Design audit](p4/holdout.csv)
+
+Run `sh p4/run.sh` from the root. All Phase 4 inputs are included. Direct CHI trial-level replication remains open.
+
+## Phase 3
 
 [Methods and results](p3/README.md) · [گزارش فارسی](p3/REPORT.fa.md) · [Simulation output](p3/validation.csv) · [Design comparison](p3/prompts.csv)
 

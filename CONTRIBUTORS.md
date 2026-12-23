@@ -5,3 +5,5 @@ OpenAI ChatGPT / Codex — AI assistance with literature search, critical synthe
 Phase 2 AI assistance included aggregate reconstruction, public worksheet extraction, resampling, code and interpretation. No primary CHI file was obtained.
 
 Phase 3 AI assistance included literature review, transcription of published aggregate counts, model development, simulation, testing and bilingual reporting. Scientific verification by a human remains pending.
+
+Phase 4 AI assistance included literature review, extraction of aggregate response frequencies, simulation, model comparison, tests and drafting. No primary CHI records were accessed.

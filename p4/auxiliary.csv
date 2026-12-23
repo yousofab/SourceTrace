@@ -1,0 +1,9 @@
+scenario,feature,panels,brier,avg_pred_minus_actual
+stable,baseline,40,0.1978128,-0.0022084
+shifted,baseline,40,0.1978128,-0.0022084
+stable,time,40,0.1887559,-0.0010828
+shifted,time,40,0.190668,-0.0007549
+stable,confidence,40,0.1548274,-0.0042266
+shifted,confidence,40,0.3475797,0.0187139
+stable,combined,40,0.1497407,-0.0029549
+shifted,combined,40,0.3206775,0.0149384
