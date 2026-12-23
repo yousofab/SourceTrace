@@ -1,4 +1,10 @@
-# SourceTrace • Phase 2
+# SourceTrace • Phase 3
+
+[Methods and results](p3/README.md) · [گزارش فارسی](p3/REPORT.fa.md) · [Simulation output](p3/validation.csv) · [Design comparison](p3/prompts.csv)
+
+Run `sh p3/run.sh` with NumPy and SciPy. Primary CHI replication remains open.
+
+## Phase 2
 
 [Phase 2 findings](PHASE2.md) · [گزارش فارسی](PHASE2.fa.md) · [Reproduce](REPRODUCE.md)
 
@@ -14,11 +20,11 @@ Decision on 21 December 2026 — proceed with a paired-response audit. Defer ada
 - [Search records](search.json) · [bounds](bounds.csv) · [design sensitivity](planning.csv)
 - [Project roles](CONTRIBUTORS.md)
 
-Run from this directory with Python 3.9+ and no dependencies.
+For the original standalone Phase 1 tests use Python 3.9+.
 
 ```sh
 python audit.py
-python -m unittest -v
+python -m unittest -v test_audit
 git diff --exit-code -- bounds.csv planning.csv
 ```
 

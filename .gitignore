@@ -4,3 +4,4 @@ __pycache__/
 data/
 private/
 .venv/
+p3/allocation.csv

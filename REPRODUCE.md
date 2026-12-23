@@ -7,7 +7,7 @@ python audit.py
 python phase2.py
 python alternatives.py
 python benchmark.py
-python -m unittest -v
+python -m unittest -v test_audit test_phase2
 git diff --exit-code -- '*.csv'
 ```
 
