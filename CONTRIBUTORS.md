@@ -9,3 +9,5 @@ Phase 3 AI assistance included literature review, transcription of published agg
 Phase 4 AI assistance included literature review, extraction of aggregate response frequencies, simulation, model comparison, tests and drafting. No primary CHI records were accessed.
 
 Phase 5 AI assistance included literature review, table verification, derivation, implementation, simulation and bilingual reporting. Human verification remains pending.
+
+Phase 6 — OpenAI ChatGPT / Codex assisted with the bilingual bank, implementation, literature review, automated checks and documentation. No GitHub identity or collaborator account is asserted. Human and browser validation remain pending.

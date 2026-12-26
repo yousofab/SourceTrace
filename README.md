@@ -1,4 +1,10 @@
-# SourceTrace • Phase 5
+# SourceTrace • Phase 6
+
+[Standalone bilingual rehearsal](p6/index.html) · [گزارش فارسی](p6/REPORT.fa.md) · [Methods & evidence](p6/README.md) · [Bank](p6/items.tsv)
+
+Download the raw HTML and open offline. Feasibility only, human validation pending.
+
+## Phase 5
 
 [Mechanism recovery](p5/README.md) · [گزارش فارسی](p5/REPORT.fa.md) · [Pilot changes](p5/protocol.md)
 
