@@ -7,3 +7,5 @@ Phase 2 AI assistance included aggregate reconstruction, public worksheet extrac
 Phase 3 AI assistance included literature review, transcription of published aggregate counts, model development, simulation, testing and bilingual reporting. Scientific verification by a human remains pending.
 
 Phase 4 AI assistance included literature review, extraction of aggregate response frequencies, simulation, model comparison, tests and drafting. No primary CHI records were accessed.
+
+Phase 5 AI assistance included literature review, table verification, derivation, implementation, simulation and bilingual reporting. Human verification remains pending.

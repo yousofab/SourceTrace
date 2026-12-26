@@ -1,4 +1,10 @@
-# SourceTrace • Phase 4
+# SourceTrace • Phase 5
+
+[Mechanism recovery](p5/README.md) · [گزارش فارسی](p5/REPORT.fa.md) · [Pilot changes](p5/protocol.md)
+
+Run `sh p5/run.sh` offline. Simulations and secondary aggregate analysis only.
+
+## Phase 4
 
 [Joint models and sampling](p4/README.md) · [گزارش فارسی](p4/REPORT.fa.md) · [Draft protocol](p4/protocol.md) · [Design audit](p4/holdout.csv)
 
