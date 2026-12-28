@@ -15,3 +15,5 @@ Phase 6 — OpenAI ChatGPT / Codex assisted with the bilingual bank, implementat
 Phase 7 — OpenAI ChatGPT / Codex assisted with the evidence refresh, design revision, contrastive bilingual tests, review forms and writing. No participant records or independent human ratings were collected.
 
 Phase 8 — OpenAI ChatGPT / Codex assisted with literature review, simulation design, software, robustness checks and drafting. Synthetic observations only. Human verification pending.
+
+Phase 9 — OpenAI ChatGPT / Codex assisted with Bayesian design, paired simulations, sensitivity analysis, offline interface and reporting. Yousef supplied both B Nazanin weights. No new participant observations.

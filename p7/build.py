@@ -42,6 +42,7 @@ page=page[:start]+"""function display(x){
 }
 """+page[end:]
 for a,b in [('6.0','7.0'),('ST6-','ST7-'),(' / 06',' / 07'),('· 06','· 07'),('۱۲۷','۲۵۵'),('127','255')]:
-    page=page.replace(a,b)
+    head,body=page.split('</style>',1)
+    page=head.replace('· 06','· 07')+'</style>'+body.replace(a,b)
 page=page.replace("let code=el('input','');","el('small',L('اجرای کامل شامل ۳۲ تمرین نگارش و دو آزمون ۲۰ موردی است. ذخیره فقط موارد کامل را حفظ می‌کند.','Full session includes 32 writing tasks and two 20-item tests. Checkpoints retain finished trials only.'));el('br','');let code=el('input','');")
 (root/'index.html').write_text(page,encoding='utf8')

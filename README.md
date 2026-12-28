@@ -1,4 +1,10 @@
-# SourceTrace • Phase 8
+# SourceTrace • Phase 9
+
+[Offline Bayesian rehearsal](p9/index.html) · [Persian reports with embedded B Nazanin](p9/Reports.fa.html) · [Design comparison](p9/README.md) · [Fresh evaluation](p9/holdout.csv)
+
+Download raw HTML to run offline. Simulated evidence only. Fixed randomized half-probing remains the rehearsal default.
+
+## Phase 8
 
 [Synthetic participants](p8/README.md) · [گزارش فارسی](p8/REPORT.fa.md) · [Planning](p8/power.csv) · [Missingness](p8/missing.csv)
 
