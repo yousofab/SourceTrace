@@ -1,4 +1,10 @@
-# SourceTrace • Phase 9
+# SourceTrace • Phase 10
+
+[Offline bilingual memory task](p10/index.html) · [Persian reports 1–10 with B Nazanin](p9/Reports.fa.html) · [How it works](p10/README.md) · [Model audit](p10/holdout.csv)
+
+Download raw HTML to rehearse. The new vignette task tests memory for fictional source labels and is separate from the co-writing task. All results are simulations.
+
+## Phase 9
 
 [Offline Bayesian rehearsal](p9/index.html) · [Persian reports with embedded B Nazanin](p9/Reports.fa.html) · [Design comparison](p9/README.md) · [Fresh evaluation](p9/holdout.csv)
 

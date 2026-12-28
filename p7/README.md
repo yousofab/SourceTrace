@@ -32,8 +32,8 @@ The same [64 source rows](../p6/items.tsv) generate three variants per F × J in
 
 | direction | original | within-item training swaps | fully permuted training |
 |---|---:|---:|---:|
-| English to Persian | 113/128 | 76.56% | 50.66% |
-| Persian to English | 112/128 | 75.90% | 50.71% |
+| English to Persian | 113/128 | 76.41% | 50.70% |
+| Persian to English | 112/128 | 75.93% | 50.72% |
 
 [controls.py](controls.py) runs 500 training perturbations per control, preserving evaluation alignment. Within-item swaps randomly exchange action and hint for each training item with probability .5 and keep goals intact. Full permutations break all training pairings. The CSV quantiles describe randomization spread, not participant confidence intervals. Residual high accuracy under partial swaps suggests shared vocabulary or structure is helpful. A local linear representation cannot certify semantic equivalence. Neural snapshots were unavailable. No claim of running the optional v6 neural script.
 

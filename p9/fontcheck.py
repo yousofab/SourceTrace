@@ -14,7 +14,7 @@ if len(sys.argv)>1:
         k,t=read(p.read_bytes())
         orig[k]=t
     assert set(orig)=={400,700}
-for path in [r.parent/'p6/index.html',r.parent/'p7/index.html',r/'index.html',r/'Reports.fa.html']:
+for path in [r.parent/'p6/index.html',r.parent/'p7/index.html',r/'index.html',r/'Reports.fa.html',r.parent/'p10/index.html']:
     html=path.read_text(encoding='utf8')
     fonts=re.findall(r'font/woff;base64,([A-Za-z0-9+/=]+)',html)
     assert len(fonts)==2

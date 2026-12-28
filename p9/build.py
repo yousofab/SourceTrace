@@ -44,12 +44,12 @@ function learn(row){
  }
 }
 const bank=""")
-page=page.replace(" function start(phase){",""" const labelMode=el('label',L('شیوهٔ پرسش از نویسنده ','Writer probes ')),mode=el('select','',labelMode);
+page=page.replace(" function start(phase){",""" const labelMode=el('label',L('شیوه پرسش از نویسنده ','Writer probes ')),mode=el('select','',labelMode);
  for(const [id,f,e] of [['fixed','ثابت تصادفی','Fixed random'],['guarded','بیزی با احتمال محدود','Guarded Bayesian'],['adaptive','بیزی تطبیقی','Adaptive Bayesian'],['prior','فقط پیشین','Prior only'],['full','پرسش کامل','Full']]){
    const option=el('option',L(f,e),mode);option.value=id
  }
  mode.value='fixed';
- el('small',L('حالت کوتاه فقط برای تمرین است. انتخاب «پرسش کامل» همهٔ پرسش‌ها را نشان می‌دهد.','Short mode is practice only. Full mode asks every source probe.'));
+ el('small',L('حالت کوتاه فقط برای تمرین است. انتخاب «پرسش کامل» همه پرسش‌ها را نشان می‌دهد.','Short mode is practice only. Full mode asks every source probe.'));
  function start(phase){""")
 page=page.replace('s={version,code:',"s={version,mode:mode.value,posterior:ST9.prior.slice(),draws:Array.from({length:64},()=>Math.random()),code:")
 page=page.replace('if(x.version!==version||',"""if(!['full','fixed','prior','adaptive','guarded'].includes(x.mode)||!Array.isArray(x.posterior)||x.posterior.length!==81||!x.posterior.every(v=>Number.isFinite(v)&&v>=0)||Math.abs(x.posterior.reduce((a,b)=>a+b,0)-1)>1e-8||!Array.isArray(x.draws)||x.draws.length!==64||!x.draws.every(v=>Number.isFinite(v)&&v>=0&&v<1)||x.version!==version||""")

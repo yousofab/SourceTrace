@@ -3,7 +3,7 @@ id,topic,action_en,action_fa,hint_en,hint_fa
 3,books,place felt pads under chairs,چسباندن پد نمدی زیر پایه‌های صندلی,move group work to another room,انتقال کار گروهی به اتاق دیگر
 4,books,label pickup boxes with short codes,برچسب‌گذاری جعبه‌های تحویل با کدهای کوتاه,arrange pickup appointments,تعیین وقت تحویل
 10,garden,label the pots with drawings,نشانه‌گذاری گلدان‌ها با نقاشی,offer a guided scent tour,برگزاری گردش با راهنمایی بر اساس بو
-12,garden,place seed envelopes in a common box,گذاشتن پاکت‌های بذر در جعبه‌ای مشترک,host a seed exchange day,برگزاری روز مبادلهٔ بذر
+12,garden,place seed envelopes in a common box,گذاشتن پاکت‌های بذر در جعبه‌ای مشترک,host a seed exchange day,برگزاری روز مبادله بذر
 13,garden,plant native flowers near the fence,کاشتن گل‌های بومی کنار حصار,set out shallow water dishes,گذاشتن ظرف‌های کم‌عمق آب
 20,museum,provide magnifiers beside the case,قرار دادن ذره‌بین کنار ویترین,show enlarged photographs,نمایش عکس‌های بزرگ‌شده
 23,museum,add benches in the courtyard,افزودن نیمکت در حیاط,create a quiet indoor lounge,ایجاد استراحتگاه آرام سرپوشیده
@@ -11,11 +11,11 @@ id,topic,action_en,action_fa,hint_en,hint_fa
 34,kitchen,label the jar lids,برچسب زدن روی در شیشه‌ها,arrange jars alphabetically,چیدن شیشه‌ها به ترتیب الفبا
 35,kitchen,hang measuring cups on hooks,آویختن پیمانه‌ها به قلاب,store appliances in a cabinet,گذاشتن وسایل در کمد
 42,music,send a reminder the night before,ارسال یادآوری شب قبل,set up instruments in advance,آماده‌سازی سازها از قبل
-44,music,keep spare copies in a folder,نگهداری نسخه‌های اضافی در پوشه,distribute digital scores,توزیع نسخهٔ دیجیتال نت‌ها
+44,music,keep spare copies in a folder,نگهداری نسخه‌های اضافی در پوشه,distribute digital scores,توزیع نسخه دیجیتال نت‌ها
 48,workshop,draw tool outlines on the board,کشیدن طرح دور ابزارها روی تخته,keep a tool checkout log,ثبت تحویل و بازگشت ابزار
 52,workshop,store brushes in closed tubes,نگهداری قلم‌موها در لوله‌های دربسته,fit a fabric hood over the stand,انداختن پوشش پارچه‌ای روی پایه
 53,workshop,prepare a board of sample swatches,آماده کردن تابلوی نمونه‌های رنگ,test colors on spare tiles,امتحان کردن رنگ‌ها روی کاشی‌های اضافی
-54,workshop,cover clay blocks with damp towels,پوشاندن قطعه‌های گل با حولهٔ نم‌دار,seal clay in airtight bags,بستن گل در کیسه‌های درزبندی‌شده
-55,workshop,use a shared calendar,استفاده از تقویم مشترک,offer fixed walk-in hours,تعیین ساعت‌های مراجعهٔ آزاد
+54,workshop,cover clay blocks with damp towels,پوشاندن قطعه‌های گل با حوله نم‌دار,seal clay in airtight bags,بستن گل در کیسه‌های درزبندی‌شده
+55,workshop,use a shared calendar,استفاده از تقویم مشترک,offer fixed walk-in hours,تعیین ساعت‌های مراجعه آزاد
 60,school,arrange paired playground activities,برگزاری فعالیت‌های دونفره در حیاط,pair newcomers with a classroom buddy,معرفی یک همکلاسی همراه به هر تازه‌وارد
-62,school,stagger breaks by grade,زمان‌بندی جداگانهٔ زنگ تفریح برای هر پایه,open another serving counter,باز کردن محل دوم توزیع غذا
+62,school,stagger breaks by grade,زمان‌بندی جداگانه زنگ تفریح برای هر پایه,open another serving counter,باز کردن محل دوم توزیع غذا

@@ -1,5 +1,5 @@
 lang,full,style_balanced_accuracy,min_tokens,max_tokens,mean_tokens,mean_action_hint_cos,max_action_hint_cos,max_id_zero_based
-fa,0,0.7656,8,16,11.38,0.043,0.3204,2
-fa,1,1.0,10,18,13.38,0.043,0.3204,2
+fa,0,0.7656,8,16,11.38,0.0429,0.3204,2
+fa,1,1.0,10,18,13.38,0.0429,0.3204,2
 en,0,0.8594,8,13,10.44,0.0367,0.2284,33
 en,1,1.0,10,15,12.44,0.0367,0.2284,33
