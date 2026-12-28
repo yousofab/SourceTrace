@@ -1,4 +1,10 @@
-# SourceTrace • Phase 6
+# SourceTrace • Phase 7
+
+[Offline rehearsal](p7/index.html) · [گزارش فارسی](p7/REPORT.fa.md) · [Allocation and bilingual checks](p7/README.md) · [Design comparison](p7/residual.csv)
+
+Download raw HTML for v7. The 32-target lists are for rehearsal. Human validation pending.
+
+## Phase 6
 
 [Standalone bilingual rehearsal](p6/index.html) · [گزارش فارسی](p6/REPORT.fa.md) · [Methods & evidence](p6/README.md) · [Bank](p6/items.tsv)
 

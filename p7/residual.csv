@@ -1,0 +1,7 @@
+version,features,I,E,same_workflow_status,I_E_joint,target_vs_foil_balanced
+6,F+T+J+order,0.833333,0.585286,0.585286,0.45931,0.54069
+6,F+T+J+order+topic,0.963542,0.911784,0.92513,0.898112,0.939453
+7-candidate-48,F+T+J+order+K,0.5,0.5,0.5,0.25,0.5
+7-candidate-48,F+T+J+order+K+topic,0.5,0.5,1.0,0.5,0.75
+7-final-32,F+T+J+order+K,0.5,0.5,0.5,0.25,0.5
+7-final-32,F+T+J+order+K+topic,0.5,0.5,0.5,0.25,0.5
