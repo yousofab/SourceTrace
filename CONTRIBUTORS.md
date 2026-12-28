@@ -13,3 +13,5 @@ Phase 5 AI assistance included literature review, table verification, derivation
 Phase 6 — OpenAI ChatGPT / Codex assisted with the bilingual bank, implementation, literature review, automated checks and documentation. No GitHub identity or collaborator account is asserted. Human and browser validation remain pending.
 
 Phase 7 — OpenAI ChatGPT / Codex assisted with the evidence refresh, design revision, contrastive bilingual tests, review forms and writing. No participant records or independent human ratings were collected.
+
+Phase 8 — OpenAI ChatGPT / Codex assisted with literature review, simulation design, software, robustness checks and drafting. Synthetic observations only. Human verification pending.

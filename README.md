@@ -1,4 +1,10 @@
-# SourceTrace • Phase 7
+# SourceTrace • Phase 8
+
+[Synthetic participants](p8/README.md) · [گزارش فارسی](p8/REPORT.fa.md) · [Planning](p8/power.csv) · [Missingness](p8/missing.csv)
+
+Run `sh p8/run.sh` for the simulation audit. No participant observations or calibrated human replicas.
+
+## Phase 7
 
 [Offline rehearsal](p7/index.html) · [گزارش فارسی](p7/REPORT.fa.md) · [Allocation and bilingual checks](p7/README.md) · [Design comparison](p7/residual.csv)
 
