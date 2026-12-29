@@ -1,0 +1,21 @@
+# Single-session pilot | review draft, 13.0
+
+Purpose: estimate feasibility and response revision in a fictional observer task. No claim about AI self-authorship, hidden-state validity, treatment or cognitive diagnosis. No recruitment has occurred. The public route is a demonstration only. Prior demo exposure could teach the task. Screen for prior exposure separately before scheduling.
+
+## Before human use
+
+The responsible investigator should complete institutional review or document the applicable determination, finalize the participant sheet in each language and obtain required approvals. Specify investigator and independent contact, purpose, procedures, burden, voluntariness, fatigue, lack of promised benefit, compensation if any, data recipients, handling, retention date and deletion method, withdrawal by session ID and limits after aggregation. Establish private transfer and access controls before distribution. The checkboxes record self-attestation, not verified age or approval. No individual evaluation or incentives contingent on accuracy. Adults only by design. Provide the information sheet separately. Use one language per visit and one visit per person. Do not recruit through repository issues.
+
+## Proposed logistics, not powered inference
+
+First check comprehension in 3–5 usability walkthroughs per language outside the analytic set. Revise and freeze instructions, then plan 20 starts per language as a feasibility budget. A separate nonidentifying tally of starts, stops and completed sessions is needed because the app only exports on completion. Do not infer completion from files received. Track lost files separately. Proposed review targets per language are at least 80% completion among starts, median task time at most 15 min and at least 80% of imported sessions without QC flags. Review any data loss or privacy incident before expansion. These thresholds are local choices, not validated cutoffs. Timing excludes consent and practice and includes the midpoint break. Check reading comprehension and font rendering, especially on mobile. Participants may stop without saving. No resume in this short form.
+
+## Locked analysis proposal
+
+Primary feasibility outcomes as above. Secondary behavioral endpoint is the per-session yes-rate difference in changes (positive minus negative guess). Use all 8 trials in each arm, indicator 1 for yes, 0 otherwise. Analyze uncertainty and refusal separately. For partial identification, replace skipped entries by extrema independently respecting the signed contrast. For missing sessions, the dashboard cannot provide bounds without the starts tally. No-cue flip rate among paired binary answers measures spontaneous revision. Cross-check baseline balance, selection into binary responses, language, prompt and fatigue effects before interpretation. Descriptive pooled trial accuracy, revision and high vs low confidence splits have different denominators. Do not pool languages for confirmatory inference without testing equivalence.
+
+QC flags at least 5 trials with either latency below 250 ms, 3 with background tab during either judgment, or 5 with a skipped judgment. Retain all by default. Compare flagged-excluded estimates separately. No automatic fraud label. First RT medians use visible initial binary decisions within 250–60,000 ms. Confidence is optional and follows the first binary choice only. RT uses JS performance timing, not physical display onset. Repeated answers, confidence prompts and guessing can themselves alter behavior. A participant bootstrap resamples whole session IDs, 2,000 replicates, seed 13, percentile ranks 50 and 1,950 at n>=5. It assumes independent people and conditions on the bank. Small-n intervals are descriptive. No HMM fitting to this short protocol. A future study needs externally calibrated anchors and participant/item validation.
+
+## Data handling
+
+Private pseudonymous files are plaintext. Keep in access-controlled storage outside Git. Maintain a withdrawal log separately, remove matching files from archives and backups per approved policy. Do not publish small cells or comparisons allowing subtraction. Threshold of 20 for an optional review export is a convenience only. Never commit dashboard backups. Git hosting can log normal traffic. There is no application-level collection on the demo route.

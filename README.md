@@ -1,4 +1,10 @@
-# SourceTrace • Phase 12
+# SourceTrace • Phase 13
+
+[Downloadable no-save demo](docs/index.html) · [Local pilot](p13/index.html) · [Offline research dashboard](p13/dashboard.html) · [Protocol](p13/protocol.md) · [Persian reports 1–13](p9/Reports.fa.html) · [Methods](p13/README.md)
+
+Download raw HTML to run locally. No published participant data. Do not attach responses, backups or identifiers to issues. This is a feasibility prototype for fictional source judgments. Human validation pending.
+
+## Phase 12
 
 [Open in GitHub Codespaces](https://codespaces.new/yousofab/SourceTrace) · [Offline app](p12/index.html) · [Persian reports 1–12](p9/Reports.fa.html) · [Methods and private registry](p12/README.md) · [Benchmark](p12/benchmark.csv)
 

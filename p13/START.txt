@@ -1,0 +1,6 @@
+SourceTrace 13 | Windows x64
+Extract first. Open SourceTrace13.exe beside index.html or open index.html directly.
+Use Demo for a no-save walkthrough. The unsigned launcher just opens your browser.
+For researchers: read protocol.md. Local pilot saves a result only by choice.
+Open dashboard.html locally. Import results and save a private backup before closing.
+Never post results or backups to GitHub. See Reports.fa.html for the Persian guide.

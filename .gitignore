@@ -5,3 +5,8 @@ data/
 private/
 .venv/
 p3/allocation.csv
+
+*.st13.json
+*.result.json
+*.resume.json
+*.sqlite*

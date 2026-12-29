@@ -1,0 +1,5 @@
+private/
+*.exe
+*.sqlite*
+*.st13.json
+__pycache__/
