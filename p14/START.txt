@@ -1,0 +1,7 @@
+SourceTrace 14 | Windows x64
+Extract first. Open SourceTrace14.exe beside index.html or open index.html directly.
+Demo.html runs without recording. The unsigned launcher opens the browser.
+Researchers: read preregistration.md. Use a separate reviewed study sheet.
+The pilot exports a file by choice. Cloud storage permission is optional.
+Open dashboard.html locally, import files, and save a private backup before exiting.
+Never publish private files. See Reports.fa.html for the Persian guide.

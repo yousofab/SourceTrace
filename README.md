@@ -1,4 +1,10 @@
-# SourceTrace • Phase 13
+# SourceTrace • Phase 14
+
+[Try the bilingual demo](https://yousofab.github.io/SourceTrace/) · [Research methods](p14/README.md) · [Preregistration draft](p14/preregistration.md) · [Persian reports 1–14](p9/Reports.fa.html) · [Offline dashboard](p14/dashboard.html)
+
+The demo sends no responses. Only consented private files are eligible for researcher-mediated cloud import. Never post study data to GitHub. All calibration benchmarks are synthetic.
+
+## Phase 13
 
 [Downloadable no-save demo](docs/index.html) · [Local pilot](p13/index.html) · [Offline research dashboard](p13/dashboard.html) · [Protocol](p13/protocol.md) · [Persian reports 1–13](p9/Reports.fa.html) · [Methods](p13/README.md)
 

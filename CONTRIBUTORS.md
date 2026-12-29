@@ -25,3 +25,5 @@ Phase 11 — OpenAI ChatGPT / Codex assisted with evidence review, latent-class 
 Phase 12 — OpenAI ChatGPT / Codex assisted with literature synthesis, HMM implementation, stress tests, Windows packaging, optional private registry and reports. All benchmark results are synthetic. Human review pending.
 
 Phase 13 — ChatGPT / Codex assisted with the evidence review, paired revision design, dashboard, synthetic audit and release preparation. Human review and live participant validation pending.
+
+Phase 14 — ChatGPT / Codex assisted with the bilingual site, private registry, calibration audit, release checks and draft preregistration. Synthetic observations only. Institutional and human validation pending.
