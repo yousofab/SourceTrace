@@ -1,4 +1,10 @@
-# SourceTrace • Phase 10
+# SourceTrace • Phase 11
+
+[Robustness and identification](p11/README.md) · [Offline rehearsal](p11/index.html) · [Persian reports 1–11 with B Nazanin](p9/Reports.fa.html) · [Planning](p11/planning.csv)
+
+Synthetic observer study. Added uncued trials and tested whether persistent participant strategies can be separated from trial-level mixtures. No human recruitment target established.
+
+## Phase 10
 
 [Offline bilingual memory task](p10/index.html) · [Persian reports 1–10 with B Nazanin](p9/Reports.fa.html) · [How it works](p10/README.md) · [Model audit](p10/holdout.csv)
 

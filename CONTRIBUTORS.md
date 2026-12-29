@@ -19,3 +19,5 @@ Phase 8 — OpenAI ChatGPT / Codex assisted with literature review, simulation d
 Phase 9 — OpenAI ChatGPT / Codex assisted with Bayesian design, paired simulations, sensitivity analysis, offline interface and reporting. Yousef supplied both B Nazanin weights. No new participant observations.
 
 Phase 10 — OpenAI ChatGPT / Codex assisted with literature review, stimulus construction, recovery experiments, interface and Persian rendering checks. Synthetic evidence only. Independent review pending.
+
+Phase 11 — OpenAI ChatGPT / Codex assisted with evidence review, latent-class simulations, interface, tests and reporting. Synthetic evidence only. Human review pending.

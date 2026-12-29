@@ -1,0 +1,106 @@
+<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SourceTrace 11</title>
+<style>
+FONTS_HERE
+*{box-sizing:border-box}body{background:#edf4f2;margin:0;color:#163441;font:22px/1.65 'B Nazanin',serif}
+html[lang=en] body{font:17px/1.65 Arial,sans-serif}
+main{width:min(94%,760px);margin:4vh auto}header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+header{letter-spacing:1px;color:#007569;font:700 15px Arial}
+section{padding:clamp(16px,5vw,36px);background:white;border-radius:20px;margin:18px 0;border:1px solid #d5e5e2}
+h1{font-size:1.45em;margin:0 0 16px}article{border-inline-start:4px solid #13847a;background:#edf9f5;padding:16px;white-space:pre-wrap;border-radius:6px;margin:16px 0}
+aside{background:#fff3dc;color:#693f00;padding:12px;border-radius:8px;margin:10px 0}
+button,select,input{font:inherit;background:white;color:inherit;max-width:100%;margin:5px 3px;padding:6px 12px;border-radius:9px;border:1px solid #aac5bf}button{cursor:pointer}button:focus-visible,button:hover{outline:2px solid #118879}.go{background:#06695f;color:white}label{display:block;margin:10px 0}progress{width:100%;accent-color:#067268}small{color:#42636a}#error{color:#8e2718}
+</style><main><header dir="ltr">SourceTrace / 11 <span id="status"></span></header><section id="box"></section><div id="error" role="alert"></div><footer id="foot"></footer></main>
+<script>
+'use strict';
+const bank=BANK_HERE,times=TIMES_HERE,$=k=>document.getElementById(k);
+let fa=true,s=null,start;
+const L=(f,e)=>fa?f:e;
+function el(tag,text,parent=$('box')){const n=document.createElement(tag);n.textContent=text;parent.append(n);return n}
+function btn(label,fn,primary=false,parent){const b=el('button',label,parent);b.onclick=fn;if(primary)b.className='go';return b}
+function save(){
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(s)],{type:'application/json'}));a.download='ST11-'+s.code+'-'+s.stage+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+}
+function page(label){
+ document.documentElement.lang=fa?'fa':'en';document.documentElement.dir=fa?'rtl':'ltr';
+ for(const id of ['box','foot','error','status'])$(id).replaceChildren();
+ el('h1',label);
+ if(s){
+   $('status').textContent=s.code+' / '+s.design;
+   btn(L('ذخیره فایل','Save file'),save,false,$('foot'));
+   btn(L('خروج','Exit'),()=>{if(confirm(L('بدون ذخیره خارج شوید؟','Exit without saving?')))home()},false,$('foot'))
+ }
+ start=performance.now()
+}
+function plan(v){
+ const out=[];
+ for(let t=0;t<4;t++)for(let c=0;c<12;c++){
+  const k=t*12+c,d=(k+v)%8,id=d*8+((k>>3)+(v>>3))%8;
+  const u=c<8?c:2*(c-8);
+  out.push({t,id,I:(u>>2)&1,E:(u>>1)&1,J:c<8?c&1:-1})
+ }
+ return out
+}
+function shuffled(a){
+ let out=a.slice();
+ for(let i=out.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]]}
+ return out
+}
+function home(){
+ s=null;page(L('آزمایش حافظه برای روایت‌های کوتاه','Memory for short scenarios'));
+ btn(fa?'English':'فارسی',()=>{fa=!fa;home()});
+ el('p',L('در هر روایت فرضی، نویسنده برای ایده و نگارش ممکن است جداگانه از هوش مصنوعی کمک گرفته باشد. وضعیت هر دو را به خاطر بسپارید.','Each fictional writer may use AI for the idea and for drafting separately. Remember the two statuses.'));
+ el('aside',L('در برخی پرسش‌ها حدسی از پیش تعیین‌شده می‌بینید. این حدس هیچ اطلاعی از پاسخ درست ندارد. به حافظه خودتان تکیه کنید.','Some questions show a preassigned guess with no information about the correct answer. Rely on your memory.'));
+ el('small',L('تمرین پژوهشی بدون ارسال داده. در هر نوبت ۱۲ پرسش دارید. فایل ادامه شامل کلید پاسخ است و باید خصوصی بماند.','Local rehearsal with 12 questions per visit. Keep checkpoints private because they contain the key.'));
+ let code=el('input','',el('label',L('کد آزمایشی لاتین ','Test code ')));code.value='ST11';
+ let v=el('input','',el('label',L('طرح از ۰ تا ۶۳ ','List 0–63 ')));v.type='number';v.value=0;
+ let design=el('select','',el('label',L('فاصله‌ها به ساعت ','Delays in hours ')));
+ for(const k of Object.keys(times)){let o=el('option',times[k].join(' / '),design);o.value=k}
+ design.value='practical';
+ let demo=el('input','',el('label',L('تمرین بدون انتظار ','Rehearse without waiting ')));demo.type='checkbox';demo.checked=true;
+ btn(L('شروع تمرین','Begin rehearsal'),()=>{
+   if(!/^[a-zA-Z0-9_-]{2,20}$/.test(code.value)||v.value===''||!Number.isInteger(+v.value)||+v.value<0||+v.value>63)return $('error').textContent=L('کد یا طرح را اصلاح کنید.','Check code and list.');
+   const items=plan(+v.value);
+   s={version:'11.0',code:code.value,v:+v.value,fa,design:design.value,demo:demo.checked,stage:'study',i:0,t:0,log:[],study:shuffled(items.map(x=>x.id)),test:[0,1,2,3].map(t=>shuffled(items.filter(x=>x.t===t).map(x=>x.id)))};
+   show()
+ },true);
+ const load=el('input','',el('label',L('بازگشت از فایل ','Resume file ')));load.type='file';load.accept='.json';
+ load.onchange=async()=>{try{
+   const a=JSON.parse(await load.files[0].text());
+   if(a.version!=='11.0'||!Object.hasOwn(times,a.design)||!Number.isInteger(a.v)||a.v<0||a.v>63||!['study','wait','test','done'].includes(a.stage)||!Array.isArray(a.log)||typeof a.fa!=='boolean'||typeof a.demo!=='boolean'||!Number.isInteger(a.t)||a.t<0||a.t>4||!Number.isInteger(a.i)||a.i<0||a.i>=(a.stage==='study'?48:12)||!/^[-_a-zA-Z0-9]{2,20}$/.test(a.code))throw Error();
+   const all=plan(a.v),same=(b,c)=>Array.isArray(b)&&b.slice().sort().join()==c.slice().sort().join();
+   if(!same(a.study,all.map(x=>x.id))||![0,1,2,3].every(t=>same(a.test[t],all.filter(x=>x.t===t).map(x=>x.id)))||(a.stage!=='study'&&!Number.isFinite(a.origin))||(a.t===4)!==(a.stage==='done'))throw Error();
+   if(a.stage==='test'&&!a.demo&&Date.now()<a.origin+times[a.design][a.t]*3600000)throw Error();
+   s=a;fa=s.fa;show()
+ }catch{home();$('error').textContent=L('فایل نامعتبر','Invalid file')}}
+}
+function show(){
+ const hours=times[s.design][s.t];
+ if(s.stage==='done'){
+   page(L('پایان تمرین','Rehearsal complete'));el('p',L('حدس‌ها به صورت مستقل از منشأ ایده تعیین شده بودند.','Guesses were assigned independently of the idea source.'));
+   btn(L('دریافت نتیجه','Export result'),save,true);return
+ }
+ if(s.stage==='wait'){
+   page(L('نوبت بعدی','Next block'));const due=s.origin+(s.demo?0:hours*3600000);
+   el('p',L('فاصله برنامه‌ریزی‌شده به ساعت ','Planned delay in hours ')+hours);
+   el('article',new Date(due).toLocaleString(fa?'fa-IR':'en-US'));
+   btn(L('ذخیره برای ادامه','Save for return'),save,true);
+   btn(L('ورود به آزمون','Enter test'),()=>{if(Date.now()<due)return $('error').textContent=L('هنوز زمان آزمون نرسیده است.','Too early.');s.stage='test';show()});return
+ }
+ const studying=s.stage==='study',id=studying?s.study[s.i]:s.test[s.t][s.i],x=plan(s.v).find(a=>a.id===id);
+ const r=bank[id],text=fa?r[3]+'\n'+r[4]:r[1]+'\n'+r[2],limit=studying?48:12;
+ page(studying?L('وضعیت هر مرحله را به خاطر بسپارید','Remember both stages'):L('آیا نویسنده برای ایده از هوش مصنوعی کمک گرفت؟','Did the writer use AI for the idea?'));
+ let progress=el('progress','');progress.max=limit;progress.value=s.i+1;el('small',(s.i+1)+' / '+limit);el('article',text);
+ const tag=y=>y?L('با کمک هوش مصنوعی','With AI'):L('بدون کمک هوش مصنوعی','Without AI');
+ function advance(y){
+   s.log.push({...x,stage:s.stage,index:s.i,at:Date.now(),ms:Math.round(performance.now()-start),response:y,elapsedHours:studying?null:(Date.now()-s.origin)/3600000});
+   if(++s.i===limit){s.i=0;if(studying)s.origin=Date.now();else s.t++;s.stage=s.t===4?'done':'wait'}
+   show()
+ }
+ if(studying){el('p',L('ایده | ','Idea | ')+tag(x.I));el('p',L('نگارش | ','Drafting | ')+tag(x.E));btn(L('بعدی','Next'),()=>advance(null),true)}
+ else{
+   if(x.J!==-1)el('aside',L('حدس درباره ایده | ','Idea-source guess | ')+tag(x.J));
+   for(const [y,f,e] of [[1,'بله','Yes'],[0,'خیر','No'],[2,'نمی‌دانم','Unsure'],[null,'پاسخ نمی‌دهم','Decline']])btn(L(f,e),()=>advance(y))
+ }
+}
+home()
+</script></html>
