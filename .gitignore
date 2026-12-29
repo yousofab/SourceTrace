@@ -10,3 +10,5 @@ p3/allocation.csv
 *.result.json
 *.resume.json
 *.sqlite*
+
+*.st14.json
