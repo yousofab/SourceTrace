@@ -1,0 +1,10 @@
+SourceTrace 12 | Windows x64
+Extract everything first. Keep SourceTrace12.exe and index.html together.
+The unsigned launcher opens the local page in the default browser.
+You can open index.html directly instead. No install or server is needed.
+Choose a private autosave directory in a supported browser or save manually.
+Wait for the save confirmation. Resume from *.resume.json and reselect the folder.
+Only *.result.json is intended for import. Never share the checkpoint.
+The demo skips waiting. Timed mode uses visits at 0, 24, 72 and 168 hours.
+This is a research rehearsal, not a validated assessment.
+See Reports.fa.html for the Persian guide with embedded B Nazanin.

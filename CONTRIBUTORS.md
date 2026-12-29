@@ -21,3 +21,5 @@ Phase 9 — OpenAI ChatGPT / Codex assisted with Bayesian design, paired simulat
 Phase 10 — OpenAI ChatGPT / Codex assisted with literature review, stimulus construction, recovery experiments, interface and Persian rendering checks. Synthetic evidence only. Independent review pending.
 
 Phase 11 — OpenAI ChatGPT / Codex assisted with evidence review, latent-class simulations, interface, tests and reporting. Synthetic evidence only. Human review pending.
+
+Phase 12 — OpenAI ChatGPT / Codex assisted with literature synthesis, HMM implementation, stress tests, Windows packaging, optional private registry and reports. All benchmark results are synthetic. Human review pending.

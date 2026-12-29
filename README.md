@@ -1,4 +1,10 @@
-# SourceTrace • Phase 11
+# SourceTrace • Phase 12
+
+[Open in GitHub Codespaces](https://codespaces.new/yousofab/SourceTrace) · [Offline app](p12/index.html) · [Persian reports 1–12](p9/Reports.fa.html) · [Methods and private registry](p12/README.md) · [Benchmark](p12/benchmark.csv)
+
+Synthetic strategy-switching study. Keep port 8120 private. Only explicitly deposited results enter the workspace SQLite database. Back up privately. No human validation.
+
+## Phase 11
 
 [Robustness and identification](p11/README.md) · [Offline rehearsal](p11/index.html) · [Persian reports 1–11 with B Nazanin](p9/Reports.fa.html) · [Planning](p11/planning.csv)
 

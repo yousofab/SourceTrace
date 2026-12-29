@@ -1,0 +1,14 @@
+case,size,groups,minimum_screens,flagged_groups,flagged_people
+fixed,20,200,4,0,48
+fatigue,20,200,4,0,57
+drift,20,200,4,0,18
+iid,20,200,4,0,12
+pause,20,200,4,0,56
+newpause,20,200,4,1,202
+switch,20,200,4,63,573
+one,20,200,4,0,151
+weak,20,200,4,0,34
+short,20,200,4,2,186
+missing,20,200,4,10,307
+unlinked,20,200,4,0,25
+reversed,20,200,4,50,503

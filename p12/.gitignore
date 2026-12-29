@@ -1,0 +1,6 @@
+private/
+*.resume.json
+*.result.json
+*.sqlite*
+*.exe
+__pycache__/
