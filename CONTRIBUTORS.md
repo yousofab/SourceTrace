@@ -31,3 +31,5 @@ Phase 14 — ChatGPT / Codex assisted with the bilingual site, private registry,
 Phase 15 — ChatGPT / Codex assisted with the targeted review, simulation and station code, tests, bilingual drafts and interpretation. No human data or ethics approval asserted.
 
 Phase 16 — ChatGPT / Codex assisted with the literature review, design, code, simulation, testing and bilingual documentation. No human validation claimed.
+
+Phase 17 — ChatGPT / Codex assisted with the targeted review, conditional identification argument, modeling, offline task, tests and reports. Human review pending.

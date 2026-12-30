@@ -1,0 +1,13 @@
+design,measure,parameters,rank,min_singular
+2,choice,3,2,0
+2,choice,4,2,0
+2,choice,5,2,0
+2,joint,3,3,0.06933801
+2,joint,4,3,0
+2,joint,5,4,0
+4,choice,3,3,0.21944465
+4,choice,4,3,0
+4,choice,5,3,0
+4,joint,3,3,0.19538237
+4,joint,4,4,0.0304493
+4,joint,5,5,0.01052804

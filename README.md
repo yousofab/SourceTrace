@@ -1,4 +1,10 @@
-# SourceTrace • Phase 16
+# SourceTrace • Phase 17
+
+[Conditional identification](p17/README.md) · [Persian report](p17/REPORT.fa.md) · [Validation](p17/validation.csv) · [Offline walkthrough](p17/index.html) · [Reports 1–17](p9/Reports.fa.html)
+
+Synthetic benchmark only. No human or EEG findings.
+
+## Phase 16
 
 [Delayed study](p16/README.md) · [Persian report](p16/REPORT.fa.md) · [Audit](p16/audit.csv) · [Protocol draft](p16/protocol.md) · [Reports 1–16](p9/Reports.fa.html)
 
