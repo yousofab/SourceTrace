@@ -1,0 +1,23 @@
+section{max-width:840px}
+#panel.welcome{max-width:980px}
+h1{font-size:clamp(29px,4.2vw,48px)}
+.lead{max-width:720px;color:#405d62}
+.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px auto}
+.paths>div{background:#f0f6f3;padding:18px;border-radius:16px;display:flex;flex-direction:column;align-items:flex-start}
+.paths span{font:600 13px system-ui;letter-spacing:1px;color:#00675e}
+.paths h2{margin:8px 0}
+.paths p{font-size:.92em;flex-grow:1;line-height:1.55}
+.paths button{width:100%;margin:0;padding:7px}
+.paths>div:last-child{background:#f8f2e8}
+#panel .note{font-size:.87em;margin:12px 0;color:#52666b}
+#panel .toggle{font-family:'B Nazanin',serif;font-size:21px}
+#panel .stage{display:grid;grid-template-rows:1fr 1fr;gap:6px;margin:10px auto}
+.slot,.neutral{display:grid;place-items:center;min-height:96px;text-align:center;padding:8px 12px;border:1px dashed #acc5bd;border-radius:13px;font-size:1.1em}
+.slot.active,.neutral{background:#eef6f4;border:1px solid #d5e7df;font-weight:bold}
+.neutral{margin:12px 0}
+#panel h1.trial{font-size:1.28em}
+#panel .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.actions button{margin:0}
+#panel .prompt{text-align:center;font-size:1.18em;font-weight:bold;color:#06584f;min-height:50px}
+progress{accent-color:#00675e;width:100%;height:8px}
+@media(max-width:720px){.paths{grid-template-columns:1fr}.paths>div{padding:14px}.slot{min-height:80px}#panel .actions{gap:6px}.actions button{padding:8px 6px}section{margin-top:12px}}

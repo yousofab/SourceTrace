@@ -1,0 +1,8 @@
+allocation,metric,runs,flagged,abstain,mean,sd
+balanced,two_sided_label,5000,0.046,,-0.000106,0.070959
+balanced,choice,5000,0.0026,0.9884,,
+balanced,choice_rt,5000,0.003,0.9826,,
+balanced,joint,5000,0.0028,0.9814,,
+balanced,guard,5000,0.0008,0.992,,
+balanced,adjusted,5000,0.0024,0.9846,,
+focused,two_sided_label,5000,0.0508,,-0.000981,0.062717

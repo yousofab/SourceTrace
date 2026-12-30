@@ -1,4 +1,10 @@
-# SourceTrace • Phase 18
+# SourceTrace • Phase 19
+
+[Label and context design](p19/README.md) · [Persian report](p19/REPORT.fa.md) · [Offline exercise](p19/index.html) · [Interactive results](p19/results.fa.html) · [Reports 1–19](p9/Reports.fa.html)
+
+The new technical rehearsal separates advisor labels, availability of a suggested response and source-free spatial questions. Simulations show when a common EEG shift can mislead model comparison. Phase 18 data support a randomized negative control only. No human AI-label effect is claimed. Download the HTML files and open them locally.
+
+## Phase 18
 
 [Human EEG benchmark](p18/README.md) · [Persian report](p18/REPORT.fa.md) · [Cross-study transfer](p18/transfer.csv) · [Reports 1–18](p9/Reports.fa.html)
 

@@ -22,3 +22,5 @@ p3/allocation.csv
 raw/
 p18/.venv/
 p18/__pycache__/
+
+*.st19.json

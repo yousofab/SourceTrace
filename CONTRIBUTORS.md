@@ -35,3 +35,5 @@ Phase 16 — ChatGPT / Codex assisted with the literature review, design, code, 
 Phase 17 — ChatGPT / Codex assisted with the targeted review, conditional identification argument, modeling, offline task, tests and reports. Human review pending.
 
 Phase 18 — ChatGPT / Codex assisted with literature review, code, public EEG reanalysis, transfer testing, audit and reporting. Original data credits are in p18/README.md. Independent human review pending.
+
+Phase 19 — ChatGPT / Codex assisted with targeted research, study design, implementation, synthetic and negative-control analyses, QA and bilingual reporting. Independent human review pending.
