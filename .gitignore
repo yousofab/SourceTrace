@@ -16,3 +16,9 @@ p3/allocation.csv
 *.st16.json
 *.st16.json.*.tmp
 *.st17.json
+
+*.eeg
+*.RData
+raw/
+p18/.venv/
+p18/__pycache__/

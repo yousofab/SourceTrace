@@ -1,4 +1,10 @@
-# SourceTrace • Phase 17
+# SourceTrace • Phase 18
+
+[Human EEG benchmark](p18/README.md) · [Persian report](p18/REPORT.fa.md) · [Cross-study transfer](p18/transfer.csv) · [Reports 1–18](p9/Reports.fa.html)
+
+Secondary analysis of public word and object recognition EEG. Parietal group differences warrant further study. Incremental prediction and cross-study decoding remain uncertain. Phase 17 mechanisms remain unvalidated.
+
+## Phase 17
 
 [Conditional identification](p17/README.md) · [Persian report](p17/REPORT.fa.md) · [Validation](p17/validation.csv) · [Offline walkthrough](p17/index.html) · [Reports 1–17](p9/Reports.fa.html)
 
