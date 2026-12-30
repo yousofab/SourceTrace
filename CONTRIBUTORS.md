@@ -29,3 +29,5 @@ Phase 13 — ChatGPT / Codex assisted with the evidence review, paired revision 
 Phase 14 — ChatGPT / Codex assisted with the bilingual site, private registry, calibration audit, release checks and draft preregistration. Synthetic observations only. Institutional and human validation pending.
 
 Phase 15 — ChatGPT / Codex assisted with the targeted review, simulation and station code, tests, bilingual drafts and interpretation. No human data or ethics approval asserted.
+
+Phase 16 — ChatGPT / Codex assisted with the literature review, design, code, simulation, testing and bilingual documentation. No human validation claimed.

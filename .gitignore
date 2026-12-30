@@ -12,3 +12,6 @@ p3/allocation.csv
 *.sqlite*
 
 *.st14.json
+
+*.st16.json
+*.st16.json.*.tmp

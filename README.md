@@ -1,4 +1,10 @@
-# SourceTrace • Phase 15
+# SourceTrace • Phase 16
+
+[Delayed study](p16/README.md) · [Persian report](p16/REPORT.fa.md) · [Audit](p16/audit.csv) · [Protocol draft](p16/protocol.md) · [Reports 1–16](p9/Reports.fa.html)
+
+Synthetic review kit only. Public demo unchanged.
+
+## Phase 15
 
 [Recovery results](p15/REPORT.fa.md) · [Station and analysis](p15/README.md) · [Pilot addendum](p15/protocol.md) · [Persian reports 1–15](p9/Reports.fa.html)
 
